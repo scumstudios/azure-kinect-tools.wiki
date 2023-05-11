@@ -1,7 +1,7 @@
 # Volumetric Capture Research Timeline
 A log of our research, as part of the Digital Media Nomads project at [Scum Studios](https://www.scumstudios.be)
 
-##### May 2023
+#### May 2023
 
 ***Workflow changes***
 - Switching to Linux development environment for custom-built pipeline. (Linux Mint 20.3)
@@ -25,7 +25,7 @@ A log of our research, as part of the Digital Media Nomads project at [Scum Stud
 ***
 
 
-##### April 2023
+#### April 2023
 
 ***Workflow changes***
 - Switched to optical fiber 15m USB cables.
@@ -45,7 +45,7 @@ A log of our research, as part of the Digital Media Nomads project at [Scum Stud
 
 ***
 
-##### March 2023
+#### March 2023
 
 ***Workflow Changes***
 - Added a [Startech PEXUSB3S44V](https://www.startech.com/en-us/cards-adapters/pexusb3s44v) dedicated USB card to workstation.
@@ -62,7 +62,7 @@ A log of our research, as part of the Digital Media Nomads project at [Scum Stud
 ***
 
 
-### February 2023
+#### February 2023
 
 ***Initial Setup & Hardware Acquisition***
 - 4x Azure Kinect cameras
