@@ -1,7 +1,7 @@
 # Scum Studios Azure Kinect Volumetric Research
 A place for our research project to collect information and progress on volumetric capture with multiple Azure Kinect cameras.
 
-## Relevant software
+## Software Tested During Research
 
 Open Source Projects:
 
