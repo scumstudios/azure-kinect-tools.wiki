@@ -5,7 +5,7 @@ A place for our research project to collect information and progress on volumetr
 
 Open Source Projects:
 
-Python Wrappers
+Python Wrappers for K4A SDK
 
 - [PyKinect Azure](https://github.com/ibaiGorordo/pyKinectAzure) can be installed through pip: ```pip install pykinect_azure```
 - [pyk4a](https://github.com/etiennedub/pyk4a)
@@ -21,3 +21,8 @@ Commercial Solutions:
 - [Brekel Pointcloud](https://brekel.com/brekel-pointcloud-v3/)
 - [Depthkit](https://www.depthkit.tv/)
 - EF EVE (discontinued)
+
+Useful libraries for point cloud and image processing:
+
+- Open3D
+- OpenCV
