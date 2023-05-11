@@ -1,0 +1,1 @@
+This wiki documents the research done at Scum Studios in to volumetric capture with multiple Azure Kinect cameras.
