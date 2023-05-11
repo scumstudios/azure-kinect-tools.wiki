@@ -1,4 +1,3 @@
-# Volumetric Capture Research Timeline
 A log of our research, as part of the Digital Media Nomads project at [Scum Studios](https://www.scumstudios.be)
 
 #### May 2023
