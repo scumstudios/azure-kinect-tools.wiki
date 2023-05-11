@@ -64,15 +64,15 @@ A log of our research, as part of the Digital Media Nomads project at [Scum Stud
 
 ### February 2023
 
-#### Initial Setup & Hardware Acquisition
+***Initial Setup & Hardware Acquisition***
 - 4x Azure Kinect cameras
 - 4x 15m active USB cable extensions
 - 4x 3.5mm Sync cables
 - Workstation with RTX 4080, intended to run the [Brekel Point Cloud v3](https://brekel.com/brekel-pointcloud-v3/) software.
 
-#### Issues
+***Issues***
 - Running 3+ cameras off the USB ports on the workstation motherboard tends to overload the USB controller and hard lock the software and in some cases the OS (Windows 11).
 - Unable to run the desired full 4 camera setup.
 
-#### Findings
+***Findings***
 - Even with all the issues, a first few recordings are created with 2 cameras.
