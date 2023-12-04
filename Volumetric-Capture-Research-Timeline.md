@@ -1,5 +1,84 @@
 A log of our research, as part of the Digital Media Nomads project at [Scum Studios](https://www.scumstudios.be)
 
+#### September 2023
+
+***Workflow changes***
+- Finalizing scripts due to discontinuation of Azure Kinect cameras
+- Point clouds can now be depth clipped and filtered with single conversion script
+- Tried to implement multiprocessing but kept getting incorrect matches between depth and color data
+
+***Issues***
+- Multithreading keeps giving problems during conversion
+- Azure Kinect cameras have been discontinued
+- Azure Kinect SDK won't receive any more updates, making it harder to use them in future versions of Linux
+
+***Findings***
+- We're able to make 4K 30fps recordings with our four cameras consistently
+- Syncronization works well, even on longer (5 mins+) recordings
+- While long recodrings are possible, even with all the filtering and optimizations  datasets are still quite large
+- For a budget system this is still a great solution for offline applications, but the future is currently unclear with regards to the discontinuation of the cameras and software
+
+***
+
+#### August 2023
+
+***Workflow changes***
+- Switching focus to improve speed in some of the conversion operations
+- Added fixed point number downsampling algorithm to conversion script
+- Point cloud edge / nearest neighbour filtering added to conversion script, allowing for some automated parameter based cleanup
+- Dropped direct conversion to Alembic target
+- Dropped automatic alignment target
+
+***Issues***
+- Still need to work on optimizing all of the steps of the conversion process.
+- Converting directly to alembic would add unnecessary complexity and not enough value
+- Automatic alignment doesn't work due to lens distortion
+
+***Findings***
+- Data heavy workflow can be tedious to manage, but the results are quite promising
+- One downside of the Kinect cameras is that they upscale their depth data to the recording resolution, leading to unwanted artifacts in certain situations
+- While most surfaces can be recorded quite accurately, dark and / or relective fabrics are sometimes not recognized due to the infrared light not being reflected back to the sensor
+- Capturing large volumes leads to inconsistencies in outer regions due to lens distortion
+
+***
+
+#### July 2023
+
+***Workflow changes***
+- Recording script finishing touches, all cameras are detected correctly every time, even on newer versions of Linux
+- Conversion script is getting more robust, trying to use Open3D to align point clouds automatically for each frame
+- Testing camera distances to find optimal resolutions for different shots / situations
+- Initial implementation of downsampling, giving each frame the same amount of points
+
+***Issues***
+- Automatic alignment is proving to be quite a hurdle
+- Point clouds suffer from distortion due to singular viewpoint and fixed conversion model
+
+***Findings***
+- Slowest part of the workflow is the manual alignment
+- Rather than trying to solve alignment in software, it might be worth building a physical rig with fixed dimensions
+- Converting to PLY can still be on the slow side, depending on the number of voxel operations per frame
+
+***
+
+#### June 2023
+
+***Workflow changes***
+- Continued work on the recording script to be able to select main and sub cameras more easily
+- UI improvements to select quality and fixed recording length
+- Ongoing research to convert video sequences to Alembic directly, or through a 3D application
+
+***Issues***
+- Not able to align the point clouds automatically yet
+- Looking in to ways to compress of filter the output data, currently PLY files are raw uncompressed data
+- No automatic pruning of unneccesary data yet
+
+***Findings***
+- Scripts are working well, data management is still something to think about
+- Integration into realtime applications seems less likely to be possible due to data constraints
+
+***
+
 #### May 2023
 
 ***Workflow changes***
@@ -12,7 +91,7 @@ A log of our research, as part of the Digital Media Nomads project at [Scum Stud
 ***Issues***
 - Finding the right libraries for processing took some experimentation, settled on Open3D currently.
 - Currently still converting to PLY file sequences for each frame of video, would like to find a way to generate Alembic caches instead.
-- Had some issues getting the k4arecorder to play well with Open3d, but it worked out in the end.
+- Had some issues getting the k4arecorder to play well with Open3D, but it worked out in the end.
 
 ***Findings***
 - Decoupling recording and processing seems like the right move.
